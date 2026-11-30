@@ -34,3 +34,7 @@
 
 ## 10. Delete Genre
 <img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/8aca563e-2feb-4d8b-ace9-5cd25393e92f" />
+
+## 11. Foto POST dari Postman
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/bc21b04e-3af3-4a69-b793-b758627082f2" />
+
